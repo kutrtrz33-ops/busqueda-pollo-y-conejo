@@ -1,0 +1,13 @@
+# Configuración y credenciales locales
+.env
+.env.*
+!.env.example
+config.local.json
+secrets.*
+*.secret
+
+# Cachés y entornos locales
+__pycache__/
+*.py[cod]
+.venv/
+venv/

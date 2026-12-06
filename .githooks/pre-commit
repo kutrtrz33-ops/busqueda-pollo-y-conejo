@@ -1,0 +1,4 @@
+#!/bin/sh
+# Bloquea el commit si los blobs preparados contienen patrones sensibles.
+repo_root=$(git rev-parse --show-toplevel) || exit 2
+exec python3 "$repo_root/scripts/check_repo_secrets.py"

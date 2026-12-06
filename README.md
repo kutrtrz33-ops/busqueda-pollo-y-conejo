@@ -54,6 +54,26 @@ Estas medidas combinan indicaciones del manual de Huawei con recomendaciones gen
 
 La guía de Huawei también indica que, tras tres intentos de inicio de sesión incorrectos consecutivos, el sistema se bloquea durante un minuto y que la sesión termina por inactividad. Son comportamientos documentados del manual; no sustituyen una contraseña robusta.
 
+## Plantilla y revisión antes de commit
+
+La plantilla [`.env.example`](.env.example) contiene marcadores, no valores de la instalación. No la rellenes con contraseñas, SSID ni direcciones reales. Los archivos locales `.env`, `.env.*` (excepto `.env.example`), `config.local.json` y `secrets.*` están excluidos por `.gitignore`.
+
+Antes de preparar cambios, ejecuta:
+
+```sh
+python3 scripts/check_repo_secrets.py --worktree
+```
+
+Para activar una comprobación automática al hacer commit, configura el hook local una sola vez:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+El hook examina los blobs preparados en el índice de Git, no los valores del área de trabajo que no formarían parte del commit. También puedes ejecutarlo manualmente con `python3 scripts/check_repo_secrets.py` después de `git add`. El escáner bloquea asignaciones sospechosas de credenciales o identificadores, direcciones MAC, IP privadas/locales y archivos binarios que no puede inspeccionar; sus mensajes muestran solo ruta, línea y categoría, nunca el valor detectado. Las redes reservadas para documentación están permitidas.
+
+Es una defensa preventiva basada en patrones, no una garantía de detección completa. Revisa también capturas, archivos codificados y cambios grandes; si se expone una clave, cámbiala inmediatamente. El validador no confirma qué opciones están disponibles en el firmware Totalplay.
+
 ## Privacidad
 
 Este repositorio es público. No añadas contraseñas, SSID, direcciones de administración, direcciones MAC, números de serie, códigos de producto únicos, códigos QR ni capturas que los revelen. Mantén esos datos en un gestor de contraseñas o en un registro privado. Si una credencial se publica accidentalmente, cámbiala; borrar el archivo o el historial no invalida una credencial expuesta.
