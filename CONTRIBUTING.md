@@ -12,7 +12,7 @@ Puedes proponer mejoras de redacción, accesibilidad, formato, enlaces o documen
 2. Trabaja en una rama y mantén el cambio enfocado en una mejora concreta.
 3. Revisa ortografía, enlaces y formato; ejecuta `git diff --check` si trabajas con Git localmente.
 4. Abre un Pull Request usando la [plantilla kawaii](.github/PULL_REQUEST_TEMPLATE.md) y explica qué cambió.
-5. Atiende los comentarios de revisión y espera a que pase el chequeo documental automático.
+5. Atiende los comentarios de revisión y espera a que pase el chequeo documental automático, que valida los enlaces internos y el logo ASCII.
 
 ## 🐾 Reglas de cuidado
 

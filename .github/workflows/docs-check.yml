@@ -24,11 +24,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for file in README.md CONTRIBUTING.md .github/PULL_REQUEST_TEMPLATE.md assets/logo-ascii.txt; do
+          for file in README.md CONTRIBUTING.md .github/PULL_REQUEST_TEMPLATE.md assets/logo-ascii.txt .github/scripts/check-markdown-links.py; do
             test -s "$file"
           done
           grep -q 'CONTRIBUTING.md' README.md
           grep -q 'docs-check.yml' README.md
+
+      - name: Check local Markdown links
+        run: python3 .github/scripts/check-markdown-links.py
 
       - name: Ensure the logo remains ASCII
         shell: bash

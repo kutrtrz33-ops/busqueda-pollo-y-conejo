@@ -61,7 +61,8 @@ Una mini marca en ASCII para reutilizar en la documentación; también está gua
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Guía para contribuir con cuidado y claridad. |
 | [`assets/logo-ascii.txt`](assets/logo-ascii.txt) | Icono ASCII reutilizable. |
 | [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Plantilla kawaii para futuras contribuciones. |
-| [`.github/workflows/docs-check.yml`](.github/workflows/docs-check.yml) | Chequeo automático de la documentación y el logo ASCII. |
+| [`.github/workflows/docs-check.yml`](.github/workflows/docs-check.yml) | Chequeo automático de documentación, enlaces internos y logo ASCII. |
+| [`.github/scripts/check-markdown-links.py`](.github/scripts/check-markdown-links.py) | Revisa destinos locales de los enlaces Markdown. |
 | [`commit-count-demo.txt`](commit-count-demo.txt) | Archivo de demostración de conteos; se conserva sin cambios. |
 
 ## 🎬 ¿Quieres contribuir?
