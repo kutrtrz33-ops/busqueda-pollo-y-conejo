@@ -18,6 +18,10 @@
   <sub>Ordenaditas con cariño y un toque pastel ✨</sub>
 </p>
 
+<p align="center">
+  <a href="https://github.com/kutrtrz33-ops/busqueda-pollo-y-conejo/actions/workflows/docs-check.yml"><img alt="Estado del chequeo documental" src="https://github.com/kutrtrz33-ops/busqueda-pollo-y-conejo/actions/workflows/docs-check.yml/badge.svg?branch=main"></a>
+</p>
+
 ---
 
 ## 🌷 Sobre este rinconcito
@@ -53,18 +57,36 @@ Una mini marca en ASCII para reutilizar en la documentación; también está gua
 
 | 📁 Archivo | 🍡 Para qué sirve |
 | --- | --- |
-| [`README.md`](README.md) | Presentación del proyecto y referencias. |
+| [`README.md`](README.md) | Presentación, referencias, créditos y badges. |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Guía para contribuir con cuidado y claridad. |
 | [`assets/logo-ascii.txt`](assets/logo-ascii.txt) | Icono ASCII reutilizable. |
 | [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Plantilla kawaii para futuras contribuciones. |
+| [`.github/workflows/docs-check.yml`](.github/workflows/docs-check.yml) | Chequeo automático de la documentación y el logo ASCII. |
 | [`commit-count-demo.txt`](commit-count-demo.txt) | Archivo de demostración de conteos; se conserva sin cambios. |
 
 ## 🎬 ¿Quieres contribuir?
 
-Abre un Pull Request y usa la [plantilla del siguiente episodio](.github/PULL_REQUEST_TEMPLATE.md). Explica qué cambia, comprueba los enlaces y evita incluir secretos o información personal. Pequeños cambios claros hacen que este rinconcito siga siendo fácil de cuidar. 🌸
+Lee la [guía de contribución](CONTRIBUTING.md), abre un Pull Request y usa la [plantilla del siguiente episodio](.github/PULL_REQUEST_TEMPLATE.md). Explica qué cambia, comprueba los enlaces y evita incluir secretos o información personal. 🌸
 
 ## 🌙 Mini guía de estilo
 
 Mantengamos el español como idioma principal, los títulos claros y los adornos ligeros. Los emojis y guiños kawaii son decoración: la información y las fuentes deben seguir siendo fáciles de leer. No agregues motivos privados ni datos sensibles. 🐾
+
+## 🎞️ Créditos del ending
+
+Gracias a los proyectos que mantienen las fuentes aquí enlazadas. Estos créditos reconocen las referencias utilizadas; no implican afiliación, patrocinio ni que sus autores respalden este repositorio.
+
+| 🌟 Proyecto de origen | 🎬 Aporte referenciado |
+| --- | --- |
+| [sciling/symbolic-bert-finetuning](https://github.com/sciling/symbolic-bert-finetuning) | Datos de platos en `fuzzy_food.txt`. |
+| [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | Ejemplos y prompts en `README_es-419.md`. |
+| [Azanor/thaumcraft-5](https://github.com/Azanor/thaumcraft-5) | Traducciones en `es_UY.lang`. |
+
+## 🪪 Licencia
+
+![Licencia: por definir](https://img.shields.io/badge/licencia-por%20definir-f2b5d4?style=flat-square&labelColor=6b5770)
+
+Este repositorio todavía no declara una licencia propia. No se añadió un archivo `LICENSE` ni se eligió una licencia en tu nombre; cuando decidas cuál quieres, se puede actualizar esta insignia y agregar el archivo correspondiente. Las referencias externas conservan sus propias condiciones. 🌸
 
 ## 🐇 Resumen kawaii
 

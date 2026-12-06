@@ -1,0 +1,40 @@
+name: Kawaii docs build
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    name: Validate documentation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check required project files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in README.md CONTRIBUTING.md .github/PULL_REQUEST_TEMPLATE.md assets/logo-ascii.txt; do
+            test -s "$file"
+          done
+          grep -q 'CONTRIBUTING.md' README.md
+          grep -q 'docs-check.yml' README.md
+
+      - name: Ensure the logo remains ASCII
+        shell: bash
+        run: |
+          set -euo pipefail
+          if LC_ALL=C grep -n '[^ -~]' assets/logo-ascii.txt; then
+            echo 'assets/logo-ascii.txt must contain printable ASCII characters only.'
+            exit 1
+          fi
