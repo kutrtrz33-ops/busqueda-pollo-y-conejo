@@ -8,7 +8,7 @@ Puedes proponer mejoras de redacción, accesibilidad, formato, enlaces o documen
 
 ## 🎬 El flujo del episodio
 
-1. Para cambios grandes, abre primero un Issue y describe la idea.
+1. Para cambios grandes, abre un Issue con la [plantilla de mejora kawaii](.github/ISSUE_TEMPLATE/improvement.md) y describe la idea.
 2. Trabaja en una rama y mantén el cambio enfocado en una mejora concreta.
 3. Revisa ortografía, enlaces y formato; ejecuta `git diff --check` si trabajas con Git localmente.
 4. Abre un Pull Request usando la [plantilla kawaii](.github/PULL_REQUEST_TEMPLATE.md) y explica qué cambió.

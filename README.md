@@ -3,13 +3,15 @@
 </p>
 
 ```text
-+----------------------------------------------------------------+
-|          *      (o>                      (\_/)      *          |
-|                   //\                       (o.o)              |
-|                 V_/_                         > ^ <             |
-|          sakura petals * tiny friends * pastel notes           |
-+----------------------------------------------------------------+
++--------------------------------+
+|     *(o>           (\_/) *     |
+|        //\          (o.o)      |
+|      V_/_             > ^ <    |
+| sakura petals * tiny friends * |
++--------------------------------+
 ```
+
+<p align="center"><sub>Banner decorativo en ASCII: un pollito y un conejo entre pétalos.</sub></p>
 
 <h1 align="center">🐣 POLLO Y CONEJO 🐰</h1>
 
@@ -30,11 +32,17 @@ Este repositorio reúne tres referencias públicas de GitHub con menciones relac
 
 ## 🍓 Referencias
 
-| ✨ Fuente | 🧁 ¿Qué encontramos? |
-| --- | --- |
-| [**fuzzy_food.txt** · datos de platos](https://github.com/sciling/symbolic-bert-finetuning/blob/main/fuzzy_food.txt#L6-L10) | Variantes de platos de arroz con pollo y conejo; es la coincidencia conjunta más directa. |
-| [**README_es-419.md** · prompts para imágenes](https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README_es-419.md) | Ejemplos gastronómicos con pollo y menciones a conejo en secciones distintas. |
-| [**es_UY.lang** · traducciones de videojuego](https://github.com/Azanor/thaumcraft-5/blob/master/es_UY.lang#L390-L394) | Nombres localizados de objetos relacionados con pollo y conejo dentro de un videojuego. |
+### 🍚 Recetario de platos
+
+[**fuzzy_food.txt** · datos de platos](https://github.com/sciling/symbolic-bert-finetuning/blob/main/fuzzy_food.txt#L6-L10) — Variantes de platos de arroz con pollo y conejo; es la coincidencia conjunta más directa.
+
+### 🎨 Prompts para imágenes
+
+[**README_es-419.md** · prompts para imágenes](https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README_es-419.md) — Ejemplos gastronómicos con pollo y menciones a conejo en secciones distintas.
+
+### 🎮 Traducciones de videojuego
+
+[**es_UY.lang** · traducciones de videojuego](https://github.com/Azanor/thaumcraft-5/blob/master/es_UY.lang#L390-L394) — Nombres localizados de objetos relacionados con pollo y conejo dentro de un videojuego.
 
 ## 🎀 Iconito de la pandilla
 
@@ -55,15 +63,14 @@ Una mini marca en ASCII para reutilizar en la documentación; también está gua
 
 ## 🧺 Mapa del proyectito
 
-| 📁 Archivo | 🍡 Para qué sirve |
-| --- | --- |
-| [`README.md`](README.md) | Presentación, referencias, créditos y badges. |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Guía para contribuir con cuidado y claridad. |
-| [`assets/logo-ascii.txt`](assets/logo-ascii.txt) | Icono ASCII reutilizable. |
-| [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Plantilla kawaii para futuras contribuciones. |
-| [`.github/workflows/docs-check.yml`](.github/workflows/docs-check.yml) | Chequeo automático de documentación, enlaces internos y logo ASCII. |
-| [`.github/scripts/check-markdown-links.py`](.github/scripts/check-markdown-links.py) | Revisa destinos locales de los enlaces Markdown. |
-| [`commit-count-demo.txt`](commit-count-demo.txt) | Archivo de demostración de conteos; se conserva sin cambios. |
+- [`README.md`](README.md) — Presentación, referencias, créditos y badges.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — Guía para contribuir con cuidado y claridad.
+- [`assets/logo-ascii.txt`](assets/logo-ascii.txt) — Icono ASCII reutilizable.
+- [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) — Plantilla kawaii para futuras contribuciones.
+- [`.github/ISSUE_TEMPLATE/improvement.md`](.github/ISSUE_TEMPLATE/improvement.md) — Plantilla para proponer mejoras del repositorio.
+- [`.github/workflows/docs-check.yml`](.github/workflows/docs-check.yml) — Chequeo automático de documentación, enlaces internos y logo ASCII.
+- [`.github/scripts/check-markdown-links.py`](.github/scripts/check-markdown-links.py) — Revisa destinos locales de los enlaces Markdown.
+- [`commit-count-demo.txt`](commit-count-demo.txt) — Archivo de demostración de conteos; se conserva sin cambios.
 
 ## 🎬 ¿Quieres contribuir?
 
@@ -77,11 +84,9 @@ Mantengamos el español como idioma principal, los títulos claros y los adornos
 
 Gracias a los proyectos que mantienen las fuentes aquí enlazadas. Estos créditos reconocen las referencias utilizadas; no implican afiliación, patrocinio ni que sus autores respalden este repositorio.
 
-| 🌟 Proyecto de origen | 🎬 Aporte referenciado |
-| --- | --- |
-| [sciling/symbolic-bert-finetuning](https://github.com/sciling/symbolic-bert-finetuning) | Datos de platos en `fuzzy_food.txt`. |
-| [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | Ejemplos y prompts en `README_es-419.md`. |
-| [Azanor/thaumcraft-5](https://github.com/Azanor/thaumcraft-5) | Traducciones en `es_UY.lang`. |
+- [sciling/symbolic-bert-finetuning](https://github.com/sciling/symbolic-bert-finetuning) — Datos de platos en `fuzzy_food.txt`.
+- [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) — Ejemplos y prompts en `README_es-419.md`.
+- [Azanor/thaumcraft-5](https://github.com/Azanor/thaumcraft-5) — Traducciones en `es_UY.lang`.
 
 ## 🪪 Licencia
 

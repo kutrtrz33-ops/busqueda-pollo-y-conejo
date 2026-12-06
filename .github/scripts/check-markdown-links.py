@@ -11,6 +11,7 @@ MARKDOWN_FILES = [
     ROOT / "README.md",
     ROOT / "CONTRIBUTING.md",
     ROOT / ".github" / "PULL_REQUEST_TEMPLATE.md",
+    ROOT / ".github" / "ISSUE_TEMPLATE" / "improvement.md",
 ]
 
 errors: list[str] = []
