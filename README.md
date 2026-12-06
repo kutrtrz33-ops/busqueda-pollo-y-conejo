@@ -72,6 +72,8 @@ git config core.hooksPath .githooks
 
 El hook examina los blobs preparados en el índice de Git, no los valores del área de trabajo que no formarían parte del commit. También puedes ejecutarlo manualmente con `python3 scripts/check_repo_secrets.py` después de `git add`. El escáner bloquea asignaciones sospechosas de credenciales o identificadores, direcciones MAC, IP privadas/locales y archivos binarios que no puede inspeccionar; sus mensajes muestran solo ruta, línea y categoría, nunca el valor detectado. Las redes reservadas para documentación están permitidas.
 
+El workflow [`.github/workflows/secret-check.yml`](.github/workflows/secret-check.yml) ejecuta la misma revisión en cada Pull Request dirigido a `main`, en cada push a `main` y bajo demanda desde **Actions → Secret pattern scan → Run workflow**. En CI se usa `--worktree`, ya que el índice staged local no se aplica al checkout del runner. El job requiere solo lectura del contenido y no usa secretos del repositorio. Para impedir la fusión cuando falle, configura una regla de protección para `main` y exige el check **Escáner de secretos**.
+
 Es una defensa preventiva basada en patrones, no una garantía de detección completa. Revisa también capturas, archivos codificados y cambios grandes; si se expone una clave, cámbiala inmediatamente. El validador no confirma qué opciones están disponibles en el firmware Totalplay.
 
 ## Privacidad
