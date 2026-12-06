@@ -74,7 +74,11 @@ El hook examina los blobs preparados en el índice de Git, no los valores del á
 
 El workflow [`.github/workflows/secret-check.yml`](.github/workflows/secret-check.yml) ejecuta la misma revisión en cada Pull Request dirigido a `main`, en cada push a `main` y bajo demanda desde **Actions → Secret pattern scan → Run workflow**. En CI se usa `--worktree`, ya que el índice staged local no se aplica al checkout del runner. El job requiere solo lectura del contenido y no usa secretos del repositorio. Para impedir la fusión cuando falle, configura una regla de protección para `main` y exige el check **Escáner de secretos**.
 
-Dependabot está configurado en [`.github/dependabot.yml`](.github/dependabot.yml) para revisar semanalmente las versiones de GitHub Actions y limitar a cinco los Pull Requests abiertos a la vez. El repositorio no declara dependencias Python externas; las alertas de vulnerabilidades de dependencias son una función aparte y no quedan habilitadas por esta configuración.
+Dependabot está configurado en [`.github/dependabot.yml`](.github/dependabot.yml) para revisar semanalmente las versiones de GitHub Actions y limitar a cinco los Pull Requests abiertos a la vez.
+
+El workflow [`.github/workflows/codeql.yml`](.github/workflows/codeql.yml) ejecuta CodeQL sobre Python y GitHub Actions en Pull Requests hacia `main`, pushes a `main` y una vez por semana. Usa el conjunto `security-extended` y publica los hallazgos en **Security → Code scanning**.
+
+El workflow [`.github/workflows/osv-scanner.yml`](.github/workflows/osv-scanner.yml) usa OSV-Scanner para revisar dependencias declaradas en manifiestos y archivos de bloqueo en Pull Requests, pushes a `main` y una ejecución semanal; los resultados se cargan en **Security → Code scanning**. Actualmente el repositorio no contiene manifiestos ni lockfiles de paquetes de terceros y el verificador Python utiliza solo la biblioteca estándar, así que OSV-Scanner no tendrá paquetes externos que evaluar hasta que se agreguen dependencias. Las alertas nativas de Dependabot son una función distinta de estas Actions.
 
 Es una defensa preventiva basada en patrones, no una garantía de detección completa. Revisa también capturas, archivos codificados y cambios grandes; si se expone una clave, cámbiala inmediatamente. El validador no confirma qué opciones están disponibles en el firmware Totalplay.
 
