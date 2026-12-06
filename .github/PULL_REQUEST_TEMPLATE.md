@@ -12,7 +12,7 @@
 
 ## 🧪 Escenas revisadas / comprobaciones
 
-<!-- Indica qué revisaste: enlaces, formato, lectura en móvil u otras pruebas. -->
+<!-- Indica qué revisaste: enlaces, formato, lectura en móvil u otras pruebas. Consulta la [guía de contribución](../CONTRIBUTING.md) para los comandos locales. -->
 
 ## 🐾 Checklist de calidad
 
@@ -24,7 +24,7 @@
 
 ## 🖼️ Capturas o notas opcionales
 
-<!-- Añade capturas, ejemplos o contexto adicional si ayuda a revisar el cambio. -->
+<!-- Si añades capturas, descríbelas también con texto y oculta cualquier dato personal antes de publicarlas. -->
 
 ---
 
