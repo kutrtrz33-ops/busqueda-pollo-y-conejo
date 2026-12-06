@@ -74,6 +74,8 @@ El hook examina los blobs preparados en el índice de Git, no los valores del á
 
 El workflow [`.github/workflows/secret-check.yml`](.github/workflows/secret-check.yml) ejecuta la misma revisión en cada Pull Request dirigido a `main`, en cada push a `main` y bajo demanda desde **Actions → Secret pattern scan → Run workflow**. En CI se usa `--worktree`, ya que el índice staged local no se aplica al checkout del runner. El job requiere solo lectura del contenido y no usa secretos del repositorio. Para impedir la fusión cuando falle, configura una regla de protección para `main` y exige el check **Escáner de secretos**.
 
+Dependabot está configurado en [`.github/dependabot.yml`](.github/dependabot.yml) para revisar semanalmente las versiones de GitHub Actions y limitar a cinco los Pull Requests abiertos a la vez. El repositorio no declara dependencias Python externas; las alertas de vulnerabilidades de dependencias son una función aparte y no quedan habilitadas por esta configuración.
+
 Es una defensa preventiva basada en patrones, no una garantía de detección completa. Revisa también capturas, archivos codificados y cambios grandes; si se expone una clave, cámbiala inmediatamente. El validador no confirma qué opciones están disponibles en el firmware Totalplay.
 
 ## Privacidad
